@@ -1,5 +1,58 @@
 # Changelog
 
+## [8.0.0](https://github.com/twwat/vripper-project/compare/7.3.0...8.0.0) (2026-12-18)
+
+
+### ⚠ BREAKING CHANGES
+
+* App automation ([#373](https://github.com/twwat/vripper-project/issues/373))
+* App overhaul ([#359](https://github.com/twwat/vripper-project/issues/359))
+
+### Features
+
+* add android client ([10de718](https://github.com/twwat/vripper-project/commit/10de718dd0b5e0eace3b6963fec80993f8d6dd4c))
+* add android client ([fb23f9a](https://github.com/twwat/vripper-project/commit/fb23f9ad05f984636c251b6d4d86decad1a7cbc1))
+* add android client ([41323e6](https://github.com/twwat/vripper-project/commit/41323e640ed808efdae683edee39648b295b6084))
+* App automation ([#373](https://github.com/twwat/vripper-project/issues/373)) ([e871a54](https://github.com/twwat/vripper-project/commit/e871a5420e650e0121f00fd8a262792da14d53fb)), closes [#369](https://github.com/twwat/vripper-project/issues/369)
+* App overhaul ([#359](https://github.com/twwat/vripper-project/issues/359)) ([8815fda](https://github.com/twwat/vripper-project/commit/8815fda8865cd59ba64d3a8e53f3ea6646d5db13)), closes [#357](https://github.com/twwat/vripper-project/issues/357)
+* **core:** add Organize by site option ([5ebaa42](https://github.com/twwat/vripper-project/commit/5ebaa42413a0e08a63f249fc10839d5cde8bb638)), closes [#335](https://github.com/twwat/vripper-project/issues/335)
+* **core:** configurable log level ([c9eefd0](https://github.com/twwat/vripper-project/commit/c9eefd0ba7bb621ea399dadfd374968689817a06))
+* **core:** enhance automation ([96438f7](https://github.com/twwat/vripper-project/commit/96438f72123f5bbe9bb58982e44bd86e758e6d70))
+* **core:** limit memory use and optimize image cache ([c9703db](https://github.com/twwat/vripper-project/commit/c9703dbeb7315777b3ba6810ae040561b50227dd))
+* **core:** support sock5 proxy ([a7f5d35](https://github.com/twwat/vripper-project/commit/a7f5d35136569392e94f9025b7a2d49ab5fa5e53))
+* **core:** user author instead of postedBy ([556a946](https://github.com/twwat/vripper-project/commit/556a946b5ab2c04cc8eb91fde723b76a85e319bf))
+* GUI enhancements ([#365](https://github.com/twwat/vripper-project/issues/365)) ([acff379](https://github.com/twwat/vripper-project/commit/acff379e6c6b6caf8a3c712c742ba6a1880ec822)), closes [#362](https://github.com/twwat/vripper-project/issues/362)
+* **gui:** build a lightweight gui library ([da43823](https://github.com/twwat/vripper-project/commit/da4382391c46da309258a20825fb19111fcbbd35))
+* **gui:** fields grid alignment ([4f58422](https://github.com/twwat/vripper-project/commit/4f58422852e194477ea477b80fbb936db02f8f2b))
+* **gui:** prefer native image decoder ([d91b4ef](https://github.com/twwat/vripper-project/commit/d91b4efd72b0fe2c9b4151b17b6a3a1f200019bf))
+* **gui:** ui/ux enhancements ([50f5765](https://github.com/twwat/vripper-project/commit/50f57652c8b5e8d890736f1d1e42f1e04a54ff8e))
+* log revamp ([e271a0a](https://github.com/twwat/vripper-project/commit/e271a0a9d16cea053430db4a08105ce924da2ce8))
+* **mobile:** Enhance UX ([77546e4](https://github.com/twwat/vripper-project/commit/77546e4811a45b461d36fe45fca0d25157700b14))
+* support v2 api ([b7d43b2](https://github.com/twwat/vripper-project/commit/b7d43b26a7d633879f002deb5a32fb14eaec25a9))
+* support v2 api ([03b649e](https://github.com/twwat/vripper-project/commit/03b649e52646ef806e17e4b4b36b57d06e9b785e))
+* **web:** update web and web-ui ([a71f98f](https://github.com/twwat/vripper-project/commit/a71f98f0cd523bfc3c265b19533fef240cb3beb5))
+* **web:** update web and web-ui ([aeba243](https://github.com/twwat/vripper-project/commit/aeba2439ac972824a430acdf5169227233855609))
+
+
+### Bug Fixes
+
+* **core:** clear posts ([c743663](https://github.com/twwat/vripper-project/commit/c743663087dc2a813b93677c5b74f95c6398dbaf))
+* **core:** don't remove zip artifacts when deleting a post ([3a722fb](https://github.com/twwat/vripper-project/commit/3a722fbaeecc47cc31b30d6e16d8ffe64fb9698b))
+* **core:** fix case only rename ([684f7bd](https://github.com/twwat/vripper-project/commit/684f7bde1ff2c475cbe0917f21acf2aef2c945a6)), closes [#273](https://github.com/twwat/vripper-project/issues/273)
+* **core:** fix concurrency bugs ([5fc89e9](https://github.com/twwat/vripper-project/commit/5fc89e9c1e8c86d81e1d5426c155080cd1eed014))
+* **core:** fix download bugs ([5ff6841](https://github.com/twwat/vripper-project/commit/5ff6841cc7b652a117e412dcd9a327065e1e4ae1))
+* **core:** fix performance bugs ([4a5b081](https://github.com/twwat/vripper-project/commit/4a5b08128ff38c518e0e5e3fcfab6e8b9a0b8b96))
+* **core:** fix performance bugs ([d66336c](https://github.com/twwat/vripper-project/commit/d66336c31f804b039991bb710d250d39740139bb))
+* **core:** fix sanitize function ([4c901b0](https://github.com/twwat/vripper-project/commit/4c901b0c36511aadb10bfc35d0bd4b4b2309008f))
+* **core:** prevent database lock ([cdef10a](https://github.com/twwat/vripper-project/commit/cdef10a59efb94d5bd9a1e9458af37effdbaa132))
+* **core:** status ordering issue ([51ccc45](https://github.com/twwat/vripper-project/commit/51ccc45c444766730275dd955b8c3a14b0f2d79b))
+* **gui:** fix some leaks ([ea0deb6](https://github.com/twwat/vripper-project/commit/ea0deb67ec3503eeb0382979d8b176cb9f6110c5))
+* **gui:** macos windows size issue ([2dab922](https://github.com/twwat/vripper-project/commit/2dab92200962dc591d995690663127731bd3fca8)), closes [#379](https://github.com/twwat/vripper-project/issues/379)
+* **gui:** provide platform specific gui jar ([76164b9](https://github.com/twwat/vripper-project/commit/76164b91fde3500246feb2ea604fcddfb1bb6b75))
+* **gui:** show prefix field ([c48ed68](https://github.com/twwat/vripper-project/commit/c48ed6859755b79c8dcab7f14ffdc4a2713f8e99))
+* **imx:** support new website layout ([cf64a9c](https://github.com/twwat/vripper-project/commit/cf64a9cfbc19707e46010a95c04a1db2d6e6facb))
+* **web:** fix broken grpc connection ([fe39eaa](https://github.com/twwat/vripper-project/commit/fe39eaa2b741cfa4e0ff8d701e339af8dbcc71b8))
+
 ## [7.3.0](https://github.com/dev-claw/vripper-project/compare/7.2.1...7.3.0) (2026-12-01)
 
 
